@@ -1,12 +1,12 @@
 # 🌍 TOP 10 GitHub Certifications - Africa
 
-> Last updated: November 30, 2026 at 06:08 UTC
+> Last updated: December 01, 2026 at 14:15 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Enoch Nii Lante France](https://www.credly.com/users/enoch-nii-lante-france/badges) | 14 | Cloudware Africa | Ghana |
+| 🥇 #1 | [Enoch Nii Lante France](https://www.credly.com/users/enoch-nii-lante-france/badges) | 13 | Cloudware Africa | Ghana |
 | 🥈 #2 | [Promise Igbo](https://www.credly.com/users/promise-igbo/badges) | 10 | Reliance Infosystems Limited | Nigeria |
 | 🥉 #3 | [OluDayo Orunsolu](https://www.credly.com/users/dayo777/badges) | 6 |  | Nigeria |
 |  | [Taofeeq Adeoye Bello](https://www.credly.com/users/taofeeq-bello.110ee8a5/badges) | 6 |  | Nigeria |
@@ -28,9 +28,9 @@
 ## 📊 Statistics
 
 - **Total Certified Users**: 1,165
-- **Total Badges Earned**: 1,362
+- **Total Badges Earned**: 1,361
 - **Average Badges per User**: 1.17
-- **Highest Badge Count**: 14
+- **Highest Badge Count**: 13
 
 ---
 
