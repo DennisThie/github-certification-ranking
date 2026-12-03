@@ -1,6 +1,6 @@
 # 🌍 TOP 10 GitHub Certifications - Global
 
-> Last updated: December 02, 2026 at 20:06 UTC
+> Last updated: December 03, 2026 at 23:45 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -9,10 +9,11 @@
 | 🥇 #1 | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 25 | Avanade | France |
 | 🥈 #2 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges) | 24 | Avanade | Brazil |
 |  | [Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges) | 24 | Eficode | Estonia |
-| #4 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
+|  | [Till Spindler](https://www.credly.com/users/till-spindler/badges) | 24 | Eficode | Germany |
+| #5 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
 |  | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 23 | TD SYNNEX | Brazil |
 |  | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges) | 23 | Xebia | Netherlands |
-| #7 | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
+| #8 | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
 |  | [Nico Orschel](https://www.credly.com/users/nico-orschel/badges) | 22 | Xebia | Germany |
 |  | [Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade | Brazil |
 |  | [Rob Bos](https://www.credly.com/users/rob-bos/badges) | 22 | Xebia | Netherlands |
@@ -22,8 +23,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 25,432
-- **Total Badges Earned**: 33,920
+- **Total Certified Users**: 25,615
+- **Total Badges Earned**: 34,178
 - **Average Badges per User**: 1.33
 - **Highest Badge Count**: 25
 

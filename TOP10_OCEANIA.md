@@ -1,6 +1,6 @@
 # 🌊 TOP 10 GitHub Certifications - Oceania
 
-> Last updated: December 02, 2026 at 20:05 UTC
+> Last updated: December 03, 2026 at 23:44 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -35,9 +35,9 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 622
-- **Total Badges Earned**: 877
-- **Average Badges per User**: 1.41
+- **Total Certified Users**: 633
+- **Total Badges Earned**: 889
+- **Average Badges per User**: 1.40
 - **Highest Badge Count**: 14
 
 ---
