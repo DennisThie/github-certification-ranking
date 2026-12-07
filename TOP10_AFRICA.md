@@ -1,6 +1,6 @@
 # 🌍 TOP 10 GitHub Certifications - Africa
 
-> Last updated: December 06, 2026 at 05:49 UTC
+> Last updated: December 07, 2026 at 06:11 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -21,14 +21,14 @@
 |  | [Michael Kevin Alabi-Duobu](https://www.credly.com/users/mkduobu/badges) | 4 |  | Ghana |
 |  | [Paul Wechuli](https://www.credly.com/users/paul-wechuli/badges) | 4 |  | Kenya |
 |  | [Samuel Afolabi](https://www.credly.com/users/samuel-afolabi.4b624579/badges) | 4 |  | Nigeria |
-|  | [TIMILEHIN ADEFARE](https://www.credly.com/users/timilehin-adefare.5fbf51df/badges) | 4 | Tek Experts Nigeria Limited | Nigeria |
+|  | [TIMILEHIN ADEFARE](https://www.credly.com/users/timilehin-adefare.5fbf51df/badges) | 4 |  | Nigeria |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,168
-- **Total Badges Earned**: 1,365
+- **Total Certified Users**: 1,167
+- **Total Badges Earned**: 1,364
 - **Average Badges per User**: 1.17
 - **Highest Badge Count**: 13
 

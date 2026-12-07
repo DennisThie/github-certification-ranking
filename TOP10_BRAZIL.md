@@ -1,6 +1,6 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 06, 2026 at 05:48 UTC
+> Last updated: December 07, 2026 at 06:10 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -9,9 +9,9 @@
 | 🥇 #1 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges) | 24 | Avanade | Brazil |
 | 🥈 #2 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
 |  | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 23 | TD SYNNEX | Brazil |
-| #4 | [Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade | Brazil |
-| #5 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
-|  | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges) | 21 | Avanade | Brazil |
+| #4 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges) | 22 | Avanade | Brazil |
+|  | [Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade | Brazil |
+| #6 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
 | #7 | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 19 | Avanade | Brazil |
 |  | [Matheus Barros](https://www.credly.com/users/matheus-barros.1892a132/badges) | 19 | Avanade | Brazil |
 | #9 | [Andre Nunes](https://www.credly.com/users/andre-nunes.0d03ef9b/badges) | 18 | Avanade | Brazil |
@@ -21,8 +21,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,555
-- **Total Badges Earned**: 2,232
+- **Total Certified Users**: 1,556
+- **Total Badges Earned**: 2,234
 - **Average Badges per User**: 1.44
 - **Highest Badge Count**: 24
 

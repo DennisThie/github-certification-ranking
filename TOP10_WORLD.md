@@ -1,6 +1,6 @@
 # 🌍 TOP 10 GitHub Certifications - Global
 
-> Last updated: December 06, 2026 at 05:49 UTC
+> Last updated: December 07, 2026 at 06:11 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -13,7 +13,8 @@
 | #5 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
 |  | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 23 | TD SYNNEX | Brazil |
 |  | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges) | 23 | Xebia | Netherlands |
-| #8 | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
+| #8 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges) | 22 | Avanade | Brazil |
+|  | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
 |  | [Nico Orschel](https://www.credly.com/users/nico-orschel/badges) | 22 | Xebia | Germany |
 |  | [Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade | Brazil |
 |  | [Rob Bos](https://www.credly.com/users/rob-bos/badges) | 22 | Xebia | Netherlands |
@@ -23,8 +24,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 25,645
-- **Total Badges Earned**: 34,218
+- **Total Certified Users**: 25,657
+- **Total Badges Earned**: 34,231
 - **Average Badges per User**: 1.33
 - **Highest Badge Count**: 25
 
