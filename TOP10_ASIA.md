@@ -1,6 +1,6 @@
 # 🌏 TOP 10 GitHub Certifications - Asia
 
-> Last updated: December 07, 2026 at 06:10 UTC
+> Last updated: December 08, 2026 at 09:50 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -25,8 +25,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 12,248
-- **Total Badges Earned**: 14,926
+- **Total Certified Users**: 12,251
+- **Total Badges Earned**: 14,923
 - **Average Badges per User**: 1.22
 - **Highest Badge Count**: 21
 
