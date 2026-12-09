@@ -1,6 +1,6 @@
 # 🌊 TOP 10 GitHub Certifications - Oceania
 
-> Last updated: December 08, 2026 at 09:50 UTC
+> Last updated: December 09, 2026 at 09:39 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -24,6 +24,7 @@
 |  | [Khurram Shahzad](https://www.credly.com/users/khurram-shahzad.7a11d163/badges) | 4 |  | Australia |
 |  | [Madhav Lakshminarayanan](https://www.credly.com/users/madhav-lakshminarayanan/badges) | 4 | Microsoft | Australia |
 |  | [Matt Duguid](https://www.credly.com/users/mattduguid/badges) | 4 | Self | New Zealand |
+|  | [Nathan Chau](https://www.credly.com/users/nathanchau/badges) | 4 |  | Australia |
 |  | [Ronald Pai](https://www.credly.com/users/ronald-pai.e3e25b98/badges) | 4 |  | Australia |
 |  | [Sayali Chavan](https://www.credly.com/users/sayali-chavan.46e2379d/badges) | 4 |  | Australia |
 |  | [shruti Singh](https://www.credly.com/users/shruti-singh.4e3d422a/badges) | 4 |  | Australia |
@@ -36,7 +37,7 @@
 ## 📊 Statistics
 
 - **Total Certified Users**: 636
-- **Total Badges Earned**: 891
+- **Total Badges Earned**: 892
 - **Average Badges per User**: 1.40
 - **Highest Badge Count**: 14
 
