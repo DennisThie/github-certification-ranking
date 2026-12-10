@@ -1,6 +1,6 @@
 # 🌍 TOP 10 GitHub Certifications - Africa
 
-> Last updated: December 09, 2026 at 09:39 UTC
+> Last updated: December 10, 2026 at 12:59 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -27,8 +27,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,167
-- **Total Badges Earned**: 1,363
+- **Total Certified Users**: 1,168
+- **Total Badges Earned**: 1,365
 - **Average Badges per User**: 1.17
 - **Highest Badge Count**: 13
 
