@@ -1,992 +1,992 @@
 {
   "Antigua And Barbuda": {
     "csv_file": "datasource/github-certs-antigua-and-barbuda.csv",
-    "last_updated": "2026-12-11T13:36:27.849893",
+    "last_updated": "2026-12-12T13:37:38.346214",
     "status": "success"
   },
   "Andorra": {
     "csv_file": "datasource/github-certs-andorra.csv",
-    "last_updated": "2026-12-11T13:36:30.319927",
+    "last_updated": "2026-12-12T13:37:37.120013",
     "status": "success"
   },
   "Afghanistan": {
     "csv_file": "datasource/github-certs-afghanistan.csv",
-    "last_updated": "2026-12-11T13:36:31.325090",
+    "last_updated": "2026-12-12T13:37:41.668650",
     "status": "success"
   },
   "Armenia": {
     "csv_file": "datasource/github-certs-armenia.csv",
-    "last_updated": "2026-12-11T13:36:35.073639",
+    "last_updated": "2026-12-12T13:37:38.477676",
     "status": "success"
   },
   "Albania": {
     "csv_file": "datasource/github-certs-albania.csv",
-    "last_updated": "2026-12-11T13:36:30.691983",
+    "last_updated": "2026-12-12T13:37:38.256770",
     "status": "success"
   },
   "Azerbaijan": {
     "csv_file": "datasource/github-certs-azerbaijan.csv",
-    "last_updated": "2026-12-11T13:36:31.276699",
+    "last_updated": "2026-12-12T13:37:42.219806",
     "status": "success"
   },
   "Algeria": {
     "csv_file": "datasource/github-certs-algeria.csv",
-    "last_updated": "2026-12-11T13:36:40.217072",
+    "last_updated": "2026-12-12T13:37:38.272875",
     "status": "success"
   },
   "Bahrain": {
     "csv_file": "datasource/github-certs-bahrain.csv",
-    "last_updated": "2026-12-11T13:36:40.306026",
+    "last_updated": "2026-12-12T13:37:44.435029",
     "status": "success"
   },
   "Angola": {
     "csv_file": "datasource/github-certs-angola.csv",
-    "last_updated": "2026-12-11T13:36:42.008754",
+    "last_updated": "2026-12-12T13:37:51.496007",
     "status": "success"
   },
   "Belize": {
     "csv_file": "datasource/github-certs-belize.csv",
-    "last_updated": "2026-12-11T13:36:38.047340",
+    "last_updated": "2026-12-12T13:37:42.553760",
     "status": "success"
   },
   "Bahamas": {
     "csv_file": "datasource/github-certs-bahamas.csv",
-    "last_updated": "2026-12-11T13:36:34.843361",
+    "last_updated": "2026-12-12T13:37:43.320356",
     "status": "success"
   },
   "Bhutan": {
     "csv_file": "datasource/github-certs-bhutan.csv",
-    "last_updated": "2026-12-11T13:36:38.899953",
+    "last_updated": "2026-12-12T13:37:43.667895",
     "status": "success"
   },
   "Belarus": {
     "csv_file": "datasource/github-certs-belarus.csv",
-    "last_updated": "2026-12-11T13:36:38.549450",
+    "last_updated": "2026-12-12T13:37:43.313969",
     "status": "success"
   },
   "Benin": {
     "csv_file": "datasource/github-certs-benin.csv",
-    "last_updated": "2026-12-11T13:36:44.562785",
+    "last_updated": "2026-12-12T13:37:46.294378",
     "status": "success"
   },
   "Bosnia And Herzegovina": {
     "csv_file": "datasource/github-certs-bosnia-and-herzegovina.csv",
-    "last_updated": "2026-12-11T13:36:40.771645",
+    "last_updated": "2026-12-12T13:37:43.715194",
     "status": "success"
   },
   "Brunei": {
     "csv_file": "datasource/github-certs-brunei.csv",
-    "last_updated": "2026-12-11T13:36:44.032521",
+    "last_updated": "2026-12-12T13:37:45.778601",
     "status": "success"
   },
   "Botswana": {
     "csv_file": "datasource/github-certs-botswana.csv",
-    "last_updated": "2026-12-11T13:36:47.407086",
+    "last_updated": "2026-12-12T13:37:47.798380",
     "status": "success"
   },
   "Burkina Faso": {
     "csv_file": "datasource/github-certs-burkina-faso.csv",
-    "last_updated": "2026-12-11T13:36:45.769145",
+    "last_updated": "2026-12-12T13:37:46.970271",
     "status": "success"
   },
   "Barbados": {
     "csv_file": "datasource/github-certs-barbados.csv",
-    "last_updated": "2026-12-11T13:36:37.088608",
+    "last_updated": "2026-12-12T13:37:43.071039",
     "status": "success"
   },
   "Austria": {
     "csv_file": "datasource/github-certs-austria.csv",
-    "last_updated": "2026-12-11T13:37:00.663545",
+    "last_updated": "2026-12-12T13:38:10.838063",
     "status": "success"
   },
   "Burundi": {
     "csv_file": "datasource/github-certs-burundi.csv",
-    "last_updated": "2026-12-11T13:36:46.108404",
+    "last_updated": "2026-12-12T13:37:47.514491",
     "status": "success"
   },
   "Cambodia": {
     "csv_file": "datasource/github-certs-cambodia.csv",
-    "last_updated": "2026-12-11T13:36:52.164032",
+    "last_updated": "2026-12-12T13:37:55.563386",
     "status": "success"
   },
   "Bolivia": {
     "csv_file": "datasource/github-certs-bolivia.csv",
-    "last_updated": "2026-12-11T13:37:14.362608",
+    "last_updated": "2026-12-12T13:38:04.135517",
     "status": "success"
   },
   "Cape Verde": {
     "csv_file": "datasource/github-certs-cape-verde.csv",
-    "last_updated": "2026-12-11T13:37:02.206992",
+    "last_updated": "2026-12-12T13:37:56.175501",
     "status": "success"
   },
   "Chad": {
     "csv_file": "datasource/github-certs-chad.csv",
-    "last_updated": "2026-12-11T13:37:06.617187",
+    "last_updated": "2026-12-12T13:38:01.211345",
     "status": "success"
   },
   "Cameroon": {
     "csv_file": "datasource/github-certs-cameroon.csv",
-    "last_updated": "2026-12-11T13:37:04.103108",
+    "last_updated": "2026-12-12T13:38:04.370260",
     "status": "success"
   },
   "Bangladesh": {
     "csv_file": "datasource/github-certs-bangladesh.csv",
-    "last_updated": "2026-12-11T13:37:03.461546",
+    "last_updated": "2026-12-12T13:38:08.089783",
     "status": "success"
   },
   "Bulgaria": {
     "csv_file": "datasource/github-certs-bulgaria.csv",
-    "last_updated": "2026-12-11T13:37:07.239513",
+    "last_updated": "2026-12-12T13:38:09.733602",
     "status": "success"
   },
   "Comoros": {
     "csv_file": "datasource/github-certs-comoros.csv",
-    "last_updated": "2026-12-11T13:37:08.064244",
+    "last_updated": "2026-12-12T13:38:08.517028",
     "status": "success"
   },
   "Central African Republic": {
     "csv_file": "datasource/github-certs-central-african-republic.csv",
-    "last_updated": "2026-12-11T13:37:02.847767",
+    "last_updated": "2026-12-12T13:37:57.012217",
     "status": "success"
   },
   "Croatia": {
     "csv_file": "datasource/github-certs-croatia.csv",
-    "last_updated": "2026-12-11T13:37:18.736023",
+    "last_updated": "2026-12-12T13:38:21.392908",
     "status": "success"
   },
   "Cuba": {
     "csv_file": "datasource/github-certs-cuba.csv",
-    "last_updated": "2026-12-11T13:37:08.490841",
+    "last_updated": "2026-12-12T13:38:10.094222",
     "status": "success"
   },
   "Belgium": {
     "csv_file": "datasource/github-certs-belgium.csv",
-    "last_updated": "2026-12-11T13:37:07.457964",
+    "last_updated": "2026-12-12T13:38:09.760690",
     "status": "success"
   },
   "Cyprus": {
     "csv_file": "datasource/github-certs-cyprus.csv",
-    "last_updated": "2026-12-11T13:37:28.269131",
+    "last_updated": "2026-12-12T13:38:22.581184",
     "status": "success"
   },
   "Democratic Republic Of The Congo": {
     "csv_file": "datasource/github-certs-democratic-republic-of-the-congo.csv",
-    "last_updated": "2026-12-11T13:37:18.175052",
+    "last_updated": "2026-12-12T13:38:11.207947",
     "status": "success"
   },
   "Argentina": {
     "csv_file": "datasource/github-certs-argentina.csv",
-    "last_updated": "2026-12-11T13:37:02.784114",
+    "last_updated": "2026-12-12T13:38:08.422485",
     "status": "success"
   },
   "Djibouti": {
     "csv_file": "datasource/github-certs-djibouti.csv",
-    "last_updated": "2026-12-11T13:37:19.133166",
+    "last_updated": "2026-12-12T13:38:20.460722",
     "status": "success"
   },
   "Dominica": {
     "csv_file": "datasource/github-certs-dominica.csv",
-    "last_updated": "2026-12-11T13:37:19.705694",
+    "last_updated": "2026-12-12T13:38:22.224279",
     "status": "success"
   },
   "Czech Republic": {
     "csv_file": "datasource/github-certs-czech-republic.csv",
-    "last_updated": "2026-12-11T13:37:36.311240",
+    "last_updated": "2026-12-12T13:38:24.006621",
     "status": "success"
   },
   "East Timor": {
     "csv_file": "datasource/github-certs-east-timor.csv",
-    "last_updated": "2026-12-11T13:37:30.506764",
+    "last_updated": "2026-12-12T13:38:22.975364",
     "status": "success"
   },
   "Dominican Republic": {
     "csv_file": "datasource/github-certs-dominican-republic.csv",
-    "last_updated": "2026-12-11T13:37:29.425779",
+    "last_updated": "2026-12-12T13:38:28.010301",
     "status": "success"
   },
   "Denmark": {
     "csv_file": "datasource/github-certs-denmark.csv",
-    "last_updated": "2026-12-11T13:37:43.914430",
+    "last_updated": "2026-12-12T13:38:42.472486",
     "status": "success"
   },
   "Costa Rica": {
     "csv_file": "datasource/github-certs-costa-rica.csv",
-    "last_updated": "2026-12-11T13:37:45.623096",
+    "last_updated": "2026-12-12T13:38:41.070229",
     "status": "success"
   },
   "Equatorial Guinea": {
     "csv_file": "datasource/github-certs-equatorial-guinea.csv",
-    "last_updated": "2026-12-11T13:37:44.299693",
+    "last_updated": "2026-12-12T13:38:28.359649",
     "status": "success"
   },
   "Eritrea": {
     "csv_file": "datasource/github-certs-eritrea.csv",
-    "last_updated": "2026-12-11T13:37:46.333996",
+    "last_updated": "2026-12-12T13:38:28.711240",
     "status": "success"
   },
   "El Salvador": {
     "csv_file": "datasource/github-certs-el-salvador.csv",
-    "last_updated": "2026-12-11T13:37:47.616870",
+    "last_updated": "2026-12-12T13:38:32.983243",
     "status": "success"
   },
   "Estonia": {
     "csv_file": "datasource/github-certs-estonia.csv",
-    "last_updated": "2026-12-11T13:37:51.828808",
+    "last_updated": "2026-12-12T13:38:36.705587",
     "status": "success"
   },
   "Eswatini": {
     "csv_file": "datasource/github-certs-eswatini.csv",
-    "last_updated": "2026-12-11T13:37:46.660803",
+    "last_updated": "2026-12-12T13:38:33.412984",
     "status": "success"
   },
   "Ethiopia": {
     "csv_file": "datasource/github-certs-ethiopia.csv",
-    "last_updated": "2026-12-11T13:37:58.724526",
+    "last_updated": "2026-12-12T13:38:37.909426",
     "status": "success"
   },
   "Fiji": {
     "csv_file": "datasource/github-certs-fiji.csv",
-    "last_updated": "2026-12-11T13:37:50.747269",
+    "last_updated": "2026-12-12T13:38:39.570263",
     "status": "success"
   },
   "Ecuador": {
     "csv_file": "datasource/github-certs-ecuador.csv",
-    "last_updated": "2026-12-11T13:38:04.598173",
+    "last_updated": "2026-12-12T13:38:45.632664",
     "status": "success"
   },
   "Chile": {
     "csv_file": "datasource/github-certs-chile.csv",
-    "last_updated": "2026-12-11T13:37:55.101757",
+    "last_updated": "2026-12-12T13:38:39.041363",
     "status": "success"
   },
   "Gambia": {
     "csv_file": "datasource/github-certs-gambia.csv",
-    "last_updated": "2026-12-11T13:37:53.009125",
+    "last_updated": "2026-12-12T13:38:39.913865",
     "status": "success"
   },
   "China": {
     "csv_file": "datasource/github-certs-china.csv",
-    "last_updated": "2026-12-11T13:37:49.937406",
+    "last_updated": "2026-12-12T13:38:36.380774",
     "status": "success"
   },
   "Gabon": {
     "csv_file": "datasource/github-certs-gabon.csv",
-    "last_updated": "2026-12-11T13:37:52.251321",
+    "last_updated": "2026-12-12T13:38:39.676232",
     "status": "success"
   },
   "Georgia": {
     "csv_file": "datasource/github-certs-georgia.csv",
-    "last_updated": "2026-12-11T13:38:18.455213",
+    "last_updated": "2026-12-12T13:38:54.071534",
     "status": "success"
   },
   "Ghana": {
     "csv_file": "datasource/github-certs-ghana.csv",
-    "last_updated": "2026-12-11T13:38:15.796601",
+    "last_updated": "2026-12-12T13:38:54.080511",
     "status": "success"
   },
   "Greece": {
     "csv_file": "datasource/github-certs-greece.csv",
-    "last_updated": "2026-12-11T13:38:16.104062",
+    "last_updated": "2026-12-12T13:39:01.462191",
     "status": "success"
   },
   "Finland": {
     "csv_file": "datasource/github-certs-finland.csv",
-    "last_updated": "2026-12-11T13:38:17.348438",
+    "last_updated": "2026-12-12T13:38:59.114612",
     "status": "success"
   },
   "Guinea": {
     "csv_file": "datasource/github-certs-guinea.csv",
-    "last_updated": "2026-12-11T13:38:16.843931",
+    "last_updated": "2026-12-12T13:38:49.086564",
     "status": "success"
   },
   "Grenada": {
     "csv_file": "datasource/github-certs-grenada.csv",
-    "last_updated": "2026-12-11T13:38:06.772851",
+    "last_updated": "2026-12-12T13:38:48.730042",
     "status": "success"
   },
   "Guinea-Bissau": {
     "csv_file": "datasource/github-certs-guinea-bissau.csv",
-    "last_updated": "2026-12-11T13:38:16.470664",
+    "last_updated": "2026-12-12T13:38:49.440648",
     "status": "success"
   },
   "Haiti": {
     "csv_file": "datasource/github-certs-haiti.csv",
-    "last_updated": "2026-12-11T13:38:17.204453",
+    "last_updated": "2026-12-12T13:38:50.561010",
     "status": "success"
   },
   "Guyana": {
     "csv_file": "datasource/github-certs-guyana.csv",
-    "last_updated": "2026-12-11T13:38:16.872342",
+    "last_updated": "2026-12-12T13:38:50.065487",
     "status": "success"
   },
   "Egypt": {
     "csv_file": "datasource/github-certs-egypt.csv",
-    "last_updated": "2026-12-11T13:38:18.024894",
+    "last_updated": "2026-12-12T13:39:01.175399",
     "status": "success"
   },
   "Colombia": {
     "csv_file": "datasource/github-certs-colombia.csv",
-    "last_updated": "2026-12-11T13:37:58.406187",
+    "last_updated": "2026-12-12T13:38:47.968760",
     "status": "success"
   },
   "Honduras": {
     "csv_file": "datasource/github-certs-honduras.csv",
-    "last_updated": "2026-12-11T13:38:21.805894",
+    "last_updated": "2026-12-12T13:38:55.917771",
     "status": "success"
   },
   "Iceland": {
     "csv_file": "datasource/github-certs-iceland.csv",
-    "last_updated": "2026-12-11T13:38:21.685017",
+    "last_updated": "2026-12-12T13:39:00.048561",
     "status": "success"
   },
   "Guatemala": {
     "csv_file": "datasource/github-certs-guatemala.csv",
-    "last_updated": "2026-12-11T13:38:23.663905",
+    "last_updated": "2026-12-12T13:39:01.707491",
     "status": "success"
   },
   "Iran": {
     "csv_file": "datasource/github-certs-iran.csv",
-    "last_updated": "2026-12-11T13:38:22.125351",
+    "last_updated": "2026-12-12T13:39:00.566092",
     "status": "success"
   },
   "Iraq": {
     "csv_file": "datasource/github-certs-iraq.csv",
-    "last_updated": "2026-12-11T13:38:29.390897",
+    "last_updated": "2026-12-12T13:39:05.599099",
     "status": "success"
   },
   "Hungary": {
     "csv_file": "datasource/github-certs-hungary.csv",
-    "last_updated": "2026-12-11T13:38:40.641367",
+    "last_updated": "2026-12-12T13:39:12.083186",
     "status": "success"
   },
   "Ireland": {
     "csv_file": "datasource/github-certs-ireland.csv",
-    "last_updated": "2026-12-11T13:38:48.971066",
+    "last_updated": "2026-12-12T13:39:19.708815",
     "status": "success"
   },
   "Jamaica": {
     "csv_file": "datasource/github-certs-jamaica.csv",
-    "last_updated": "2026-12-11T13:38:30.987054",
+    "last_updated": "2026-12-12T13:39:07.059710",
     "status": "success"
   },
   "Israel": {
     "csv_file": "datasource/github-certs-israel.csv",
-    "last_updated": "2026-12-11T13:38:55.872003",
+    "last_updated": "2026-12-12T13:39:23.055920",
     "status": "success"
   },
   "Jordan": {
     "csv_file": "datasource/github-certs-jordan.csv",
-    "last_updated": "2026-12-11T13:38:53.884862",
+    "last_updated": "2026-12-12T13:39:17.663089",
     "status": "success"
   },
   "Ivory Coast": {
     "csv_file": "datasource/github-certs-ivory-coast.csv",
-    "last_updated": "2026-12-11T13:38:30.615495",
+    "last_updated": "2026-12-12T13:39:05.948515",
     "status": "success"
   },
   "Indonesia": {
     "csv_file": "datasource/github-certs-indonesia.csv",
-    "last_updated": "2026-12-11T13:38:55.868210",
+    "last_updated": "2026-12-12T13:39:27.996780",
     "status": "success"
   },
   "Kiribati": {
     "csv_file": "datasource/github-certs-kiribati.csv",
-    "last_updated": "2026-12-11T13:38:54.721129",
+    "last_updated": "2026-12-12T13:39:23.413372",
     "status": "success"
   },
   "France": {
     "csv_file": "datasource/github-certs-france.csv",
-    "last_updated": "2026-12-11T13:39:08.532779",
+    "last_updated": "2026-12-12T13:39:52.317223",
     "status": "success"
   },
   "Kosovo": {
     "csv_file": "datasource/github-certs-kosovo.csv",
-    "last_updated": "2026-12-11T13:38:56.712395",
+    "last_updated": "2026-12-12T13:39:27.081007",
     "status": "success"
   },
   "Australia": {
     "csv_file": "datasource/github-certs-australia.csv",
-    "last_updated": "2026-12-11T13:38:21.869883",
+    "last_updated": "2026-12-12T13:37:38.219517",
     "status": "success"
   },
   "Kuwait": {
     "csv_file": "datasource/github-certs-kuwait.csv",
-    "last_updated": "2026-12-11T13:39:01.235717",
+    "last_updated": "2026-12-12T13:39:30.296060",
     "status": "success"
   },
   "Laos": {
     "csv_file": "datasource/github-certs-laos.csv",
-    "last_updated": "2026-12-11T13:38:56.369794",
+    "last_updated": "2026-12-12T13:39:27.555235",
     "status": "success"
   },
   "Latvia": {
     "csv_file": "datasource/github-certs-latvia.csv",
-    "last_updated": "2026-12-11T13:39:01.228920",
+    "last_updated": "2026-12-12T13:39:30.522304",
     "status": "success"
   },
   "Kyrgyzstan": {
     "csv_file": "datasource/github-certs-kyrgyzstan.csv",
-    "last_updated": "2026-12-11T13:39:00.487842",
+    "last_updated": "2026-12-12T13:39:30.731175",
     "status": "success"
   },
   "Liberia": {
     "csv_file": "datasource/github-certs-liberia.csv",
-    "last_updated": "2026-12-11T13:39:02.000706",
+    "last_updated": "2026-12-12T13:39:31.158593",
     "status": "success"
   },
   "Lesotho": {
     "csv_file": "datasource/github-certs-lesotho.csv",
-    "last_updated": "2026-12-11T13:39:06.109773",
+    "last_updated": "2026-12-12T13:39:36.956681",
     "status": "success"
   },
   "Kazakhstan": {
     "csv_file": "datasource/github-certs-kazakhstan.csv",
-    "last_updated": "2026-12-11T13:38:54.273400",
+    "last_updated": "2026-12-12T13:39:24.974089",
     "status": "success"
   },
   "Libya": {
     "csv_file": "datasource/github-certs-libya.csv",
-    "last_updated": "2026-12-11T13:39:04.390580",
+    "last_updated": "2026-12-12T13:39:33.507921",
     "status": "success"
   },
   "Lebanon": {
     "csv_file": "datasource/github-certs-lebanon.csv",
-    "last_updated": "2026-12-11T13:39:01.719624",
+    "last_updated": "2026-12-12T13:39:35.475149",
     "status": "success"
   },
   "Madagascar": {
     "csv_file": "datasource/github-certs-madagascar.csv",
-    "last_updated": "2026-12-11T13:39:05.150341",
+    "last_updated": "2026-12-12T13:39:35.848631",
     "status": "success"
   },
   "Liechtenstein": {
     "csv_file": "datasource/github-certs-liechtenstein.csv",
-    "last_updated": "2026-12-11T13:39:02.245928",
+    "last_updated": "2026-12-12T13:39:31.720517",
     "status": "success"
   },
   "Lithuania": {
     "csv_file": "datasource/github-certs-lithuania.csv",
-    "last_updated": "2026-12-11T13:39:12.724902",
+    "last_updated": "2026-12-12T13:39:43.924278",
     "status": "success"
   },
   "Malawi": {
     "csv_file": "datasource/github-certs-malawi.csv",
-    "last_updated": "2026-12-11T13:39:07.772285",
+    "last_updated": "2026-12-12T13:39:41.727904",
     "status": "success"
   },
   "Maldives": {
     "csv_file": "datasource/github-certs-maldives.csv",
-    "last_updated": "2026-12-11T13:39:06.585643",
+    "last_updated": "2026-12-12T13:39:37.478248",
     "status": "success"
   },
   "Mali": {
     "csv_file": "datasource/github-certs-mali.csv",
-    "last_updated": "2026-12-11T13:39:07.027922",
+    "last_updated": "2026-12-12T13:39:38.041648",
     "status": "success"
   },
   "Marshall Islands": {
     "csv_file": "datasource/github-certs-marshall-islands.csv",
-    "last_updated": "2026-12-11T13:39:07.937281",
+    "last_updated": "2026-12-12T13:39:40.710653",
     "status": "success"
   },
   "Malta": {
     "csv_file": "datasource/github-certs-malta.csv",
-    "last_updated": "2026-12-11T13:39:16.292851",
+    "last_updated": "2026-12-12T13:39:44.924683",
     "status": "success"
   },
   "Luxembourg": {
     "csv_file": "datasource/github-certs-luxembourg.csv",
-    "last_updated": "2026-12-11T13:39:05.242837",
+    "last_updated": "2026-12-12T13:39:40.356171",
     "status": "success"
   },
   "Mauritania": {
     "csv_file": "datasource/github-certs-mauritania.csv",
-    "last_updated": "2026-12-11T13:39:12.947750",
+    "last_updated": "2026-12-12T13:39:44.858001",
     "status": "success"
   },
   "Micronesia": {
     "csv_file": "datasource/github-certs-micronesia.csv",
-    "last_updated": "2026-12-11T13:39:13.209105",
+    "last_updated": "2026-12-12T13:39:44.391777",
     "status": "success"
   },
   "Mauritius": {
     "csv_file": "datasource/github-certs-mauritius.csv",
-    "last_updated": "2026-12-11T13:39:18.678109",
+    "last_updated": "2026-12-12T13:39:48.370742",
     "status": "success"
   },
   "Moldova": {
     "csv_file": "datasource/github-certs-moldova.csv",
-    "last_updated": "2026-12-11T13:39:13.415115",
+    "last_updated": "2026-12-12T13:39:44.737866",
     "status": "success"
   },
   "Monaco": {
     "csv_file": "datasource/github-certs-monaco.csv",
-    "last_updated": "2026-12-11T13:39:13.571814",
+    "last_updated": "2026-12-12T13:39:45.069925",
     "status": "success"
   },
   "Mongolia": {
     "csv_file": "datasource/github-certs-mongolia.csv",
-    "last_updated": "2026-12-11T13:39:13.785793",
+    "last_updated": "2026-12-12T13:39:45.243901",
     "status": "success"
   },
   "Montenegro": {
     "csv_file": "datasource/github-certs-montenegro.csv",
-    "last_updated": "2026-12-11T13:39:17.892250",
+    "last_updated": "2026-12-12T13:39:48.093785",
     "status": "success"
   },
   "Mozambique": {
     "csv_file": "datasource/github-certs-mozambique.csv",
-    "last_updated": "2026-12-11T13:39:19.114030",
+    "last_updated": "2026-12-12T13:39:47.953629",
     "status": "success"
   },
   "Canada": {
     "csv_file": "datasource/github-certs-canada.csv",
-    "last_updated": "2026-12-11T13:38:52.950886",
+    "last_updated": "2026-12-12T13:39:24.829734",
     "status": "success"
   },
   "Kenya": {
     "csv_file": "datasource/github-certs-kenya.csv",
-    "last_updated": "2026-12-11T13:39:21.882241",
+    "last_updated": "2026-12-12T13:39:40.531358",
     "status": "success"
   },
   "Nauru": {
     "csv_file": "datasource/github-certs-nauru.csv",
-    "last_updated": "2026-12-11T13:39:19.305290",
+    "last_updated": "2026-12-12T13:39:48.725533",
     "status": "success"
   },
   "Namibia": {
     "csv_file": "datasource/github-certs-namibia.csv",
-    "last_updated": "2026-12-11T13:39:21.586824",
+    "last_updated": "2026-12-12T13:39:52.517886",
     "status": "success"
   },
   "Malaysia": {
     "csv_file": "datasource/github-certs-malaysia.csv",
-    "last_updated": "2026-12-11T13:39:53.245016",
+    "last_updated": "2026-12-12T13:40:24.050445",
     "status": "success"
   },
   "Myanmar": {
     "csv_file": "datasource/github-certs-myanmar.csv",
-    "last_updated": "2026-12-11T13:39:33.772537",
+    "last_updated": "2026-12-12T13:40:12.858365",
     "status": "success"
   },
   "Germany": {
     "csv_file": "datasource/github-certs-germany.csv",
-    "last_updated": "2026-12-11T13:39:07.601479",
+    "last_updated": "2026-12-12T13:39:35.851856",
     "status": "success"
   },
   "Niger": {
     "csv_file": "datasource/github-certs-niger.csv",
-    "last_updated": "2026-12-11T13:39:29.778149",
+    "last_updated": "2026-12-12T13:40:01.394578",
     "status": "success"
   },
   "Nepal": {
     "csv_file": "datasource/github-certs-nepal.csv",
-    "last_updated": "2026-12-11T13:39:32.763966",
+    "last_updated": "2026-12-12T13:40:02.589030",
     "status": "success"
   },
   "North Korea": {
     "csv_file": "datasource/github-certs-north-korea.csv",
-    "last_updated": "2026-12-11T13:39:30.206460",
+    "last_updated": "2026-12-12T13:40:03.047642",
     "status": "success"
   },
   "Nicaragua": {
     "csv_file": "datasource/github-certs-nicaragua.csv",
-    "last_updated": "2026-12-11T13:39:29.431737",
+    "last_updated": "2026-12-12T13:40:03.062681",
     "status": "success"
   },
   "North Macedonia": {
     "csv_file": "datasource/github-certs-north-macedonia.csv",
-    "last_updated": "2026-12-11T13:39:33.757922",
+    "last_updated": "2026-12-12T13:40:08.521718",
     "status": "success"
   },
   "Morocco": {
     "csv_file": "datasource/github-certs-morocco.csv",
-    "last_updated": "2026-12-11T13:39:29.368148",
+    "last_updated": "2026-12-12T13:40:05.759530",
     "status": "success"
   },
   "Oman": {
     "csv_file": "datasource/github-certs-oman.csv",
-    "last_updated": "2026-12-11T13:39:38.719232",
+    "last_updated": "2026-12-12T13:40:13.246226",
     "status": "success"
   },
   "Palau": {
     "csv_file": "datasource/github-certs-palau.csv",
-    "last_updated": "2026-12-11T13:39:35.878413",
+    "last_updated": "2026-12-12T13:40:09.618676",
     "status": "success"
   },
   "Palestine": {
     "csv_file": "datasource/github-certs-palestine.csv",
-    "last_updated": "2026-12-11T13:39:36.274356",
+    "last_updated": "2026-12-12T13:40:09.947043",
     "status": "success"
   },
   "Panama": {
     "csv_file": "datasource/github-certs-panama.csv",
-    "last_updated": "2026-12-11T13:39:41.054537",
+    "last_updated": "2026-12-12T13:40:16.809047",
     "status": "success"
   },
   "Papua New Guinea": {
     "csv_file": "datasource/github-certs-papua-new-guinea.csv",
-    "last_updated": "2026-12-11T13:39:36.917371",
+    "last_updated": "2026-12-12T13:40:13.234210",
     "status": "success"
   },
   "New Zealand": {
     "csv_file": "datasource/github-certs-new-zealand.csv",
-    "last_updated": "2026-12-11T13:39:36.513445",
+    "last_updated": "2026-12-12T13:40:14.636185",
     "status": "success"
   },
   "Paraguay": {
     "csv_file": "datasource/github-certs-paraguay.csv",
-    "last_updated": "2026-12-11T13:39:42.834043",
+    "last_updated": "2026-12-12T13:40:18.199467",
     "status": "success"
   },
   "Italy": {
     "csv_file": "datasource/github-certs-italy.csv",
-    "last_updated": "2026-12-11T13:39:18.950083",
+    "last_updated": "2026-12-12T13:39:49.278627",
     "status": "success"
   },
   "Japan": {
     "csv_file": "datasource/github-certs-japan.csv",
-    "last_updated": "2026-12-11T13:39:37.000986",
+    "last_updated": "2026-12-12T13:40:05.992735",
     "status": "success"
   },
   "Norway": {
     "csv_file": "datasource/github-certs-norway.csv",
-    "last_updated": "2026-12-11T13:40:04.504850",
+    "last_updated": "2026-12-12T13:40:38.118897",
     "status": "success"
   },
   "Qatar": {
     "csv_file": "datasource/github-certs-qatar.csv",
-    "last_updated": "2026-12-11T13:39:59.923025",
+    "last_updated": "2026-12-12T13:40:31.304849",
     "status": "success"
   },
   "Republic Of The Congo": {
     "csv_file": "datasource/github-certs-republic-of-the-congo.csv",
-    "last_updated": "2026-12-11T13:39:58.903189",
+    "last_updated": "2026-12-12T13:40:31.629211",
     "status": "success"
   },
   "Philippines": {
     "csv_file": "datasource/github-certs-philippines.csv",
-    "last_updated": "2026-12-11T13:40:08.575690",
+    "last_updated": "2026-12-12T13:40:40.692595",
     "status": "success"
   },
   "Russia": {
     "csv_file": "datasource/github-certs-russia.csv",
-    "last_updated": "2026-12-11T13:40:00.271825",
+    "last_updated": "2026-12-12T13:40:34.772088",
     "status": "success"
   },
   "Rwanda": {
     "csv_file": "datasource/github-certs-rwanda.csv",
-    "last_updated": "2026-12-11T13:40:04.776903",
+    "last_updated": "2026-12-12T13:40:38.747839",
     "status": "success"
   },
   "Pakistan": {
     "csv_file": "datasource/github-certs-pakistan.csv",
-    "last_updated": "2026-12-11T13:39:57.447783",
+    "last_updated": "2026-12-12T13:40:34.057775",
     "status": "success"
   },
   "Saint Lucia": {
     "csv_file": "datasource/github-certs-saint-lucia.csv",
-    "last_updated": "2026-12-11T13:40:05.057779",
+    "last_updated": "2026-12-12T13:40:38.450282",
     "status": "success"
   },
   "Saint Vincent And The Grenadines": {
     "csv_file": "datasource/github-certs-saint-vincent-and-the-grenadines.csv",
-    "last_updated": "2026-12-11T13:40:05.234215",
+    "last_updated": "2026-12-12T13:40:38.815521",
     "status": "success"
   },
   "Saint Kitts And Nevis": {
     "csv_file": "datasource/github-certs-saint-kitts-and-nevis.csv",
-    "last_updated": "2026-12-11T13:40:05.642737",
+    "last_updated": "2026-12-12T13:40:39.531858",
     "status": "success"
   },
   "Samoa": {
     "csv_file": "datasource/github-certs-samoa.csv",
-    "last_updated": "2026-12-11T13:40:05.516717",
+    "last_updated": "2026-12-12T13:40:39.591390",
     "status": "success"
   },
   "San Marino": {
     "csv_file": "datasource/github-certs-san-marino.csv",
-    "last_updated": "2026-12-11T13:40:05.711262",
+    "last_updated": "2026-12-12T13:40:39.153171",
     "status": "success"
   },
   "Sao Tome And Principe": {
     "csv_file": "datasource/github-certs-sao-tome-and-principe.csv",
-    "last_updated": "2026-12-11T13:40:05.971890",
+    "last_updated": "2026-12-12T13:40:39.497585",
     "status": "success"
   },
   "Netherlands": {
     "csv_file": "datasource/github-certs-netherlands.csv",
-    "last_updated": "2026-12-11T13:40:02.900926",
+    "last_updated": "2026-12-12T13:40:36.238045",
     "status": "success"
   },
   "Romania": {
     "csv_file": "datasource/github-certs-romania.csv",
-    "last_updated": "2026-12-11T13:40:15.907278",
+    "last_updated": "2026-12-12T13:40:44.265572",
     "status": "success"
   },
   "Senegal": {
     "csv_file": "datasource/github-certs-senegal.csv",
-    "last_updated": "2026-12-11T13:40:10.587448",
+    "last_updated": "2026-12-12T13:40:43.111530",
     "status": "success"
   },
   "Seychelles": {
     "csv_file": "datasource/github-certs-seychelles.csv",
-    "last_updated": "2026-12-11T13:40:08.199741",
+    "last_updated": "2026-12-12T13:40:41.200374",
     "status": "success"
   },
   "Saudi Arabia": {
     "csv_file": "datasource/github-certs-saudi-arabia.csv",
-    "last_updated": "2026-12-11T13:40:13.660165",
+    "last_updated": "2026-12-12T13:40:46.844237",
     "status": "success"
   },
   "Sierra Leone": {
     "csv_file": "datasource/github-certs-sierra-leone.csv",
-    "last_updated": "2026-12-11T13:40:10.900920",
+    "last_updated": "2026-12-12T13:40:44.324584",
     "status": "success"
   },
   "Serbia": {
     "csv_file": "datasource/github-certs-serbia.csv",
-    "last_updated": "2026-12-11T13:40:13.451592",
+    "last_updated": "2026-12-12T13:40:49.440339",
     "status": "success"
   },
   "Solomon Islands": {
     "csv_file": "datasource/github-certs-solomon-islands.csv",
-    "last_updated": "2026-12-11T13:40:13.157057",
+    "last_updated": "2026-12-12T13:40:44.653251",
     "status": "success"
   },
   "Somalia": {
     "csv_file": "datasource/github-certs-somalia.csv",
-    "last_updated": "2026-12-11T13:40:18.501999",
+    "last_updated": "2026-12-12T13:40:55.230835",
     "status": "success"
   },
   "Slovakia": {
     "csv_file": "datasource/github-certs-slovakia.csv",
-    "last_updated": "2026-12-11T13:40:22.840827",
+    "last_updated": "2026-12-12T13:40:55.751365",
     "status": "success"
   },
   "Portugal": {
     "csv_file": "datasource/github-certs-portugal.csv",
-    "last_updated": "2026-12-11T13:40:16.007486",
+    "last_updated": "2026-12-12T13:40:42.180644",
     "status": "success"
   },
   "South Korea": {
     "csv_file": "datasource/github-certs-south-korea.csv",
-    "last_updated": "2026-12-11T13:40:14.107752",
+    "last_updated": "2026-12-12T13:40:48.178042",
     "status": "success"
   },
   "Slovenia": {
     "csv_file": "datasource/github-certs-slovenia.csv",
-    "last_updated": "2026-12-11T13:40:16.168313",
+    "last_updated": "2026-12-12T13:40:50.215021",
     "status": "success"
   },
   "South Sudan": {
     "csv_file": "datasource/github-certs-south-sudan.csv",
-    "last_updated": "2026-12-11T13:40:17.610020",
+    "last_updated": "2026-12-12T13:40:48.629516",
     "status": "success"
   },
   "Sudan": {
     "csv_file": "datasource/github-certs-sudan.csv",
-    "last_updated": "2026-12-11T13:40:16.556039",
+    "last_updated": "2026-12-12T13:40:49.798804",
     "status": "success"
   },
   "Suriname": {
     "csv_file": "datasource/github-certs-suriname.csv",
-    "last_updated": "2026-12-11T13:40:17.134049",
+    "last_updated": "2026-12-12T13:40:50.199958",
     "status": "success"
   },
   "Mexico": {
     "csv_file": "datasource/github-certs-mexico.csv",
-    "last_updated": "2026-12-11T13:40:07.821591",
+    "last_updated": "2026-12-12T13:40:47.838247",
     "status": "success"
   },
   "Nigeria": {
     "csv_file": "datasource/github-certs-nigeria.csv",
-    "last_updated": "2026-12-11T13:40:12.763570",
+    "last_updated": "2026-12-12T13:40:49.318944",
     "status": "success"
   },
   "Syria": {
     "csv_file": "datasource/github-certs-syria.csv",
-    "last_updated": "2026-12-11T13:40:18.874361",
+    "last_updated": "2026-12-12T13:40:55.555379",
     "status": "success"
   },
   "Poland": {
     "csv_file": "datasource/github-certs-poland.csv",
-    "last_updated": "2026-12-11T13:40:57.972994",
+    "last_updated": "2026-12-12T13:41:28.665926",
     "status": "success"
   },
   "Tajikistan": {
     "csv_file": "datasource/github-certs-tajikistan.csv",
-    "last_updated": "2026-12-11T13:40:23.171307",
+    "last_updated": "2026-12-12T13:40:56.082373",
     "status": "success"
   },
   "Tanzania": {
     "csv_file": "datasource/github-certs-tanzania.csv",
-    "last_updated": "2026-12-11T13:40:23.625036",
+    "last_updated": "2026-12-12T13:40:56.391746",
     "status": "success"
   },
   "South Africa": {
     "csv_file": "datasource/github-certs-south-africa.csv",
-    "last_updated": "2026-12-11T13:40:30.602519",
+    "last_updated": "2026-12-12T13:41:10.024703",
     "status": "success"
   },
   "Taiwan": {
     "csv_file": "datasource/github-certs-taiwan.csv",
-    "last_updated": "2026-12-11T13:41:18.081653",
+    "last_updated": "2026-12-12T13:41:42.792788",
     "status": "success"
   },
   "Timor Leste": {
     "csv_file": "datasource/github-certs-timor-leste.csv",
-    "last_updated": "2026-12-11T13:40:31.349030",
+    "last_updated": "2026-12-12T13:41:05.245054",
     "status": "success"
   },
   "Tonga": {
     "csv_file": "datasource/github-certs-tonga.csv",
-    "last_updated": "2026-12-11T13:40:36.364899",
+    "last_updated": "2026-12-12T13:41:09.640689",
     "status": "success"
   },
   "Togo": {
     "csv_file": "datasource/github-certs-togo.csv",
-    "last_updated": "2026-12-11T13:40:36.154786",
+    "last_updated": "2026-12-12T13:41:09.286846",
     "status": "success"
   },
   "Trinidad And Tobago": {
     "csv_file": "datasource/github-certs-trinidad-and-tobago.csv",
-    "last_updated": "2026-12-11T13:40:36.572284",
+    "last_updated": "2026-12-12T13:41:10.305757",
     "status": "success"
   },
   "Switzerland": {
     "csv_file": "datasource/github-certs-switzerland.csv",
-    "last_updated": "2026-12-11T13:40:36.738603",
+    "last_updated": "2026-12-12T13:41:09.575530",
     "status": "success"
   },
   "Turkmenistan": {
     "csv_file": "datasource/github-certs-turkmenistan.csv",
-    "last_updated": "2026-12-11T13:40:37.135217",
+    "last_updated": "2026-12-12T13:41:10.447554",
     "status": "success"
   },
   "Tuvalu": {
     "csv_file": "datasource/github-certs-tuvalu.csv",
-    "last_updated": "2026-12-11T13:40:37.577641",
+    "last_updated": "2026-12-12T13:41:10.864450",
     "status": "success"
   },
   "Sweden": {
     "csv_file": "datasource/github-certs-sweden.csv",
-    "last_updated": "2026-12-11T13:40:43.039406",
+    "last_updated": "2026-12-12T13:41:12.197506",
     "status": "success"
   },
   "Uganda": {
     "csv_file": "datasource/github-certs-uganda.csv",
-    "last_updated": "2026-12-11T13:40:42.490459",
+    "last_updated": "2026-12-12T13:41:17.625696",
     "status": "success"
   },
   "Thailand": {
     "csv_file": "datasource/github-certs-thailand.csv",
-    "last_updated": "2026-12-11T13:40:39.212569",
+    "last_updated": "2026-12-12T13:41:10.121531",
     "status": "success"
   },
   "Peru": {
     "csv_file": "datasource/github-certs-peru.csv",
-    "last_updated": "2026-12-11T13:40:35.997799",
+    "last_updated": "2026-12-12T13:41:04.728950",
     "status": "success"
   },
   "Tunisia": {
     "csv_file": "datasource/github-certs-tunisia.csv",
-    "last_updated": "2026-12-11T13:40:52.344535",
+    "last_updated": "2026-12-12T13:41:27.990908",
     "status": "success"
   },
   "United Arab Emirates": {
     "csv_file": "datasource/github-certs-united-arab-emirates.csv",
-    "last_updated": "2026-12-11T13:41:02.068188",
+    "last_updated": "2026-12-12T13:41:29.101453",
     "status": "success"
   },
   "Uruguay": {
     "csv_file": "datasource/github-certs-uruguay.csv",
-    "last_updated": "2026-12-11T13:40:57.478731",
+    "last_updated": "2026-12-12T13:41:24.604901",
     "status": "success"
   },
   "Vanuatu": {
     "csv_file": "datasource/github-certs-vanuatu.csv",
-    "last_updated": "2026-12-11T13:40:57.863623",
+    "last_updated": "2026-12-12T13:41:29.145521",
     "status": "success"
   },
   "Singapore": {
     "csv_file": "datasource/github-certs-singapore.csv",
-    "last_updated": "2026-12-11T13:40:39.831385",
+    "last_updated": "2026-12-12T13:41:10.512432",
     "status": "success"
   },
   "Vatican City": {
     "csv_file": "datasource/github-certs-vatican-city.csv",
-    "last_updated": "2026-12-11T13:40:58.225110",
+    "last_updated": "2026-12-12T13:41:29.058583",
     "status": "success"
   },
   "Venezuela": {
     "csv_file": "datasource/github-certs-venezuela.csv",
-    "last_updated": "2026-12-11T13:40:58.486924",
+    "last_updated": "2026-12-12T13:41:35.249369",
     "status": "success"
   },
   "Yemen": {
     "csv_file": "datasource/github-certs-yemen.csv",
-    "last_updated": "2026-12-11T13:40:58.870315",
+    "last_updated": "2026-12-12T13:41:29.499549",
     "status": "success"
   },
   "Uzbekistan": {
     "csv_file": "datasource/github-certs-uzbekistan.csv",
-    "last_updated": "2026-12-11T13:41:02.043438",
+    "last_updated": "2026-12-12T13:41:32.713975",
     "status": "success"
   },
   "Zambia": {
     "csv_file": "datasource/github-certs-zambia.csv",
-    "last_updated": "2026-12-11T13:41:05.924222",
+    "last_updated": "2026-12-12T13:41:32.724074",
     "status": "success"
   },
   "Turkey": {
     "csv_file": "datasource/github-certs-turkey.csv",
-    "last_updated": "2026-12-11T13:41:03.790244",
+    "last_updated": "2026-12-12T13:41:29.562260",
     "status": "success"
   },
   "Zimbabwe": {
     "csv_file": "datasource/github-certs-zimbabwe.csv",
-    "last_updated": "2026-12-11T13:41:11.561333",
+    "last_updated": "2026-12-12T13:41:37.164819",
     "status": "success"
   },
   "Vietnam": {
     "csv_file": "datasource/github-certs-vietnam.csv",
-    "last_updated": "2026-12-11T13:41:16.864544",
+    "last_updated": "2026-12-12T13:41:48.047526",
     "status": "success"
   },
   "Ukraine": {
     "csv_file": "datasource/github-certs-ukraine.csv",
-    "last_updated": "2026-12-11T13:41:17.516434",
+    "last_updated": "2026-12-12T13:41:44.468814",
     "status": "success"
   },
   "Sri Lanka": {
     "csv_file": "datasource/github-certs-sri-lanka.csv",
-    "last_updated": "2026-12-11T13:40:57.423584",
+    "last_updated": "2026-12-12T13:41:17.032503",
     "status": "success"
   },
   "Spain": {
     "csv_file": "datasource/github-certs-spain.csv",
-    "last_updated": "2026-12-11T13:41:22.826833",
+    "last_updated": "2026-12-12T13:41:59.530068",
     "status": "success"
   },
   "Brazil": {
     "csv_file": "datasource/github-certs-brazil.csv",
-    "last_updated": "2026-12-11T13:37:17.494572",
+    "last_updated": "2026-12-12T13:38:20.116844",
     "status": "success"
   },
   "United Kingdom": {
     "csv_file": "datasource/github-certs-united-kingdom.csv",
-    "last_updated": "2026-12-11T13:41:04.462479",
+    "last_updated": "2026-12-12T13:41:35.240444",
     "status": "success"
   },
   "United States": {
     "csv_file": "datasource/github-certs-united-states.csv",
-    "last_updated": "2026-12-11T13:41:15.638374",
+    "last_updated": "2026-12-12T13:41:45.162864",
     "status": "success"
   },
   "India": {
     "csv_file": "datasource/github-certs-india.csv",
-    "last_updated": "2026-12-11T13:39:35.445907",
+    "last_updated": "2026-12-12T13:40:01.064770",
     "status": "success"
   }
 }
