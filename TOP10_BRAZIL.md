@@ -1,6 +1,6 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 12, 2026 at 13:42 UTC
+> Last updated: December 13, 2026 at 11:41 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
