@@ -1,6 +1,6 @@
 # 🌍 TOP 10 GitHub Certifications - Global
 
-> Last updated: December 13, 2026 at 11:41 UTC
+> Last updated: December 14, 2026 at 12:29 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -8,10 +8,10 @@
 |------|------|--------|---------|---------|
 | 🥇 #1 | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 25 | Avanade | France |
 | 🥈 #2 | [Felipe Augusto](https://www.credly.com/users/felipementel/badges) | 24 | Avanade | Brazil |
+|  | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 24 | TD SYNNEX | Brazil |
 |  | [Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges) | 24 | Eficode | Estonia |
 |  | [Till Spindler](https://www.credly.com/users/till-spindler/badges) | 24 | Eficode | Germany |
-| #5 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
-|  | [Gabriel Tramontin](https://www.credly.com/users/gabrieltramontin/badges) | 23 | TD SYNNEX | Brazil |
+| #6 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
 |  | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges) | 23 | Xebia | Netherlands |
 | #8 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges) | 22 | Avanade | Brazil |
 |  | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
@@ -24,9 +24,9 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 25,723
-- **Total Badges Earned**: 34,348
-- **Average Badges per User**: 1.34
+- **Total Certified Users**: 25,734
+- **Total Badges Earned**: 34,335
+- **Average Badges per User**: 1.33
 - **Highest Badge Count**: 25
 
 ---
