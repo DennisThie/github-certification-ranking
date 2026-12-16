@@ -1,6 +1,6 @@
 # 🌊 TOP 10 GitHub Certifications - Oceania
 
-> Last updated: December 15, 2026 at 18:19 UTC
+> Last updated: December 16, 2026 at 11:06 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -31,13 +31,14 @@
 |  | [Stuart Eggerton](https://www.credly.com/users/stuart-eggerton/badges) | 4 |  | Australia |
 |  | [Susmitha Banda](https://www.credly.com/users/susmitha-banda.8e9506ea/badges) | 4 |  | Australia |
 |  | [Viet Luu](https://www.credly.com/users/viet-luu.28e619f2/badges) | 4 |  | Australia |
+|  | [Vikas Vaidya](https://www.credly.com/users/codespry/badges) | 4 | CV | Australia |
 
 ---
 
 ## 📊 Statistics
 
 - **Total Certified Users**: 639
-- **Total Badges Earned**: 895
+- **Total Badges Earned**: 897
 - **Average Badges per User**: 1.40
 - **Highest Badge Count**: 14
 

@@ -1,6 +1,6 @@
 # 🌎 TOP 10 GitHub Certifications - Americas
 
-> Last updated: December 15, 2026 at 18:19 UTC
+> Last updated: December 16, 2026 at 11:05 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -13,16 +13,16 @@
 |  | [Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade | Brazil |
 | #6 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
 | #7 | [Barnes Chism](https://www.credly.com/users/barnes-chism/badges) | 20 | Xebia | United States |
-| #8 | [David Daniels](https://www.credly.com/users/daviddaniels/badges) | 19 | Xebia | United States |
-|  | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 19 | Avanade | Brazil |
+|  | [David Daniels](https://www.credly.com/users/daviddaniels/badges) | 20 | Xebia | United States |
+| #9 | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 19 | Avanade | Brazil |
 |  | [Matheus Barros](https://www.credly.com/users/matheus-barros.1892a132/badges) | 19 | Avanade | Brazil |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 7,180
-- **Total Badges Earned**: 10,085
+- **Total Certified Users**: 7,178
+- **Total Badges Earned**: 10,077
 - **Average Badges per User**: 1.40
 - **Highest Badge Count**: 24
 
