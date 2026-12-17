@@ -1,6 +1,6 @@
 # 🌎 TOP 10 GitHub Certifications - Americas
 
-> Last updated: December 16, 2026 at 11:05 UTC
+> Last updated: December 17, 2026 at 04:41 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -11,19 +11,20 @@
 | 🥉 #3 | [Andre Dias](https://www.credly.com/users/andredias/badges) | 23 | Avanade | Brazil |
 | #4 | [Diego Giglioli](https://www.credly.com/users/diegolisboajj/badges) | 22 | Avanade | Brazil |
 |  | [Renan Evangelista Pereira](https://www.credly.com/users/renan-evangelista-pereira/badges) | 22 | Avanade | Brazil |
-| #6 | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
-| #7 | [Barnes Chism](https://www.credly.com/users/barnes-chism/badges) | 20 | Xebia | United States |
-|  | [David Daniels](https://www.credly.com/users/daviddaniels/badges) | 20 | Xebia | United States |
-| #9 | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 19 | Avanade | Brazil |
+| #6 | [Barnes Chism](https://www.credly.com/users/barnes-chism/badges) | 21 | Xebia | United States |
+|  | [Clayton Rodrigues Souza](https://www.credly.com/users/clayton-souza/badges) | 21 | Avanade | Brazil |
+|  | [David Daniels](https://www.credly.com/users/daviddaniels/badges) | 21 | Xebia | United States |
+|  | [Kaan Turgut](https://www.credly.com/users/hkaanturgut/badges) | 21 | Lenovo | Canada |
+| #10 | [Joao Pedro Alexandre Vieira](https://www.credly.com/users/joao-pedro-alexandre-vieira/badges) | 19 | Avanade | Brazil |
 |  | [Matheus Barros](https://www.credly.com/users/matheus-barros.1892a132/badges) | 19 | Avanade | Brazil |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 7,178
-- **Total Badges Earned**: 10,077
-- **Average Badges per User**: 1.40
+- **Total Certified Users**: 7,183
+- **Total Badges Earned**: 10,115
+- **Average Badges per User**: 1.41
 - **Highest Badge Count**: 24
 
 ---
