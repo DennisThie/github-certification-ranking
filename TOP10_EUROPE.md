@@ -1,31 +1,30 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: December 17, 2026 at 04:41 UTC
+> Last updated: December 18, 2026 at 03:57 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
 | Rank | Name | Badges | Company | Country |
 |------|------|--------|---------|---------|
-| 🥇 #1 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges) | 25 | Xebia | Netherlands |
-|  | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 25 | Avanade | France |
+| 🥇 #1 | [Olivier Delmotte](https://www.credly.com/users/o.delmotte/badges) | 26 | Avanade | France |
+| 🥈 #2 | [Jesse Houwing](https://www.credly.com/users/jessehouwing/badges) | 25 | Xebia | Netherlands |
+|  | [Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges) | 25 | Eficode | Estonia |
 |  | [Till Spindler](https://www.credly.com/users/till-spindler/badges) | 25 | Eficode | Germany |
-| #4 | [Madis Kõosaar](https://www.credly.com/users/madis-koosaar/badges) | 24 | Eficode | Estonia |
+| #5 | [Nico Orschel](https://www.credly.com/users/nico-orschel/badges) | 24 | Xebia | Germany |
 |  | [Rob Bos](https://www.credly.com/users/rob-bos/badges) | 24 | Xebia | Netherlands |
-| #6 | [Nico Orschel](https://www.credly.com/users/nico-orschel/badges) | 23 | Xebia | Germany |
-| #7 | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
+| #7 | [Joas de Groot](https://www.credly.com/users/joas707/badges) | 23 | Xebia | Netherlands |
+|  | [Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 23 | Avanade | France |
+| #9 | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
 |  | [Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges) | 22 | Xebia | Netherlands |
-| #9 | [Joas de Groot](https://www.credly.com/users/joas707/badges) | 21 | Xebia | Netherlands |
-| #10 | [Marius Boden](https://www.credly.com/users/marius-boden/badges) | 20 | Xebia | Germany |
-|  | [Sujith Quintelier](https://www.credly.com/users/sujith/badges) | 20 | Microsoft | Belgium |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,527
-- **Total Badges Earned**: 7,161
-- **Average Badges per User**: 1.58
-- **Highest Badge Count**: 25
+- **Total Certified Users**: 4,535
+- **Total Badges Earned**: 7,221
+- **Average Badges per User**: 1.59
+- **Highest Badge Count**: 26
 
 ---
 

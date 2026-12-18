@@ -1,6 +1,6 @@
 # 🌏 TOP 10 GitHub Certifications - Asia
 
-> Last updated: December 17, 2026 at 04:41 UTC
+> Last updated: December 18, 2026 at 03:57 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -14,7 +14,8 @@
 |  | [Sandeep Doddamani](https://www.credly.com/users/sandeep-doddamani/badges) | 19 | Canarys Automations Limited | India |
 |  | [Shankaragoud Biradar](https://www.credly.com/users/shankaragoud-biradar.23a05304/badges) | 19 | Canarys Automations Limited | India |
 |  | [Vinay C](https://www.credly.com/users/vinay-c.f7b7d8ef/badges) | 19 | Canarys Automations Limited | India |
-| #9 | [Adithya MS](https://www.credly.com/users/adithya-ms.f90708a6/badges) | 16 | Canarys Automations Limited | India |
+| #9 | [Niranjana K](https://www.credly.com/users/niranjana-koni/badges) | 18 | Canarys Automations Limited | India |
+| #10 | [Adithya MS](https://www.credly.com/users/adithya-ms.f90708a6/badges) | 16 | Canarys Automations Limited | India |
 |  | [Arpit Jere](https://www.credly.com/users/arpit-jere/badges) | 16 | Canarys Automations Limited | India |
 |  | [NIKHIL GOWDA N](https://www.credly.com/users/nikhil-gowda-n/badges) | 16 | Canarys Automations Limited | India |
 |  | [Praveen Huliyappanavar](https://www.credly.com/users/praveen-huliyappanavar/badges) | 16 | Canarys Automations Limited | India |
@@ -24,8 +25,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 12,260
-- **Total Badges Earned**: 14,954
+- **Total Certified Users**: 12,262
+- **Total Badges Earned**: 14,977
 - **Average Badges per User**: 1.22
 - **Highest Badge Count**: 21
 
