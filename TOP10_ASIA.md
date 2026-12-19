@@ -1,6 +1,6 @@
 # 🌏 TOP 10 GitHub Certifications - Asia
 
-> Last updated: December 18, 2026 at 03:57 UTC
+> Last updated: December 19, 2026 at 03:53 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -20,13 +20,14 @@
 |  | [NIKHIL GOWDA N](https://www.credly.com/users/nikhil-gowda-n/badges) | 16 | Canarys Automations Limited | India |
 |  | [Praveen Huliyappanavar](https://www.credly.com/users/praveen-huliyappanavar/badges) | 16 | Canarys Automations Limited | India |
 |  | [Shiva Sagar M](https://www.credly.com/users/shiva-sagar-m.9963b9a5/badges) | 16 | Canarys Automations Limited | India |
+|  | [Stephie Mercy](https://www.credly.com/users/stephie-mercy/badges) | 16 | Ivalue Infosolutions Limited | India |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 12,262
-- **Total Badges Earned**: 14,977
+- **Total Certified Users**: 12,260
+- **Total Badges Earned**: 14,973
 - **Average Badges per User**: 1.22
 - **Highest Badge Count**: 21
 
