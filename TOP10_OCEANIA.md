@@ -1,6 +1,6 @@
 # 🌊 TOP 10 GitHub Certifications - Oceania
 
-> Last updated: December 20, 2026 at 03:40 UTC
+> Last updated: December 21, 2026 at 03:59 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -9,10 +9,11 @@
 | 🥇 #1 | [Marco Celon](https://www.credly.com/users/marco-celon.53bc8019/badges) | 14 | GitHub | Australia |
 | 🥈 #2 | [Ben Leane](https://www.credly.com/users/ben-leane/badges) | 6 |  | Australia |
 |  | [Jerome Brown](https://www.credly.com/users/owretch/badges) | 6 | Mantel Group | New Zealand |
-| #4 | [Hao Chen](https://www.credly.com/users/hao-chen.c4b252a3/badges) | 5 |  | New Zealand |
+| #4 | [Ayobami Adebayo](https://www.credly.com/users/bammy/badges) | 5 | Eficode | Australia |
+|  | [Hao Chen](https://www.credly.com/users/hao-chen.c4b252a3/badges) | 5 |  | New Zealand |
 |  | [Maxim Mazurok](https://www.credly.com/users/maxim-mazurok/badges) | 5 | WiseTech Global | Australia |
 |  | [Sebastian Peter](https://www.credly.com/users/sebastian-peter/badges) | 5 | Tata Consultancy Services | Australia |
-| #7 | [Aaron Co Hee](https://www.credly.com/users/aaron-co-hee/badges) | 4 |  | Australia |
+| #8 | [Aaron Co Hee](https://www.credly.com/users/aaron-co-hee/badges) | 4 |  | Australia |
 |  | [Andre Kolodochka](https://www.credly.com/users/andre-kolodochka/badges) | 4 |  | Australia |
 |  | [Aravind Sundaram](https://www.credly.com/users/aravind-sundaram-13181/badges) | 4 |  | Australia |
 |  | [Ayodeji Ayodele](https://www.credly.com/users/ayodejiayodele/badges) | 4 |  | Australia |
@@ -40,7 +41,7 @@
 ## 📊 Statistics
 
 - **Total Certified Users**: 639
-- **Total Badges Earned**: 900
+- **Total Badges Earned**: 902
 - **Average Badges per User**: 1.41
 - **Highest Badge Count**: 14
 
