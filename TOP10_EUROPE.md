@@ -1,6 +1,6 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: December 21, 2026 at 03:58 UTC
+> Last updated: December 22, 2026 at 05:35 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -15,13 +15,14 @@
 | #7 | [Joas de Groot](https://www.credly.com/users/joas707/badges) | 23 | Xebia | Netherlands |
 |  | [Vincent Marchal](https://www.credly.com/users/vincent-marchal.87a05753/badges) | 23 | Avanade | France |
 | #9 | [Joost Voskuil](https://www.credly.com/users/joost-voskuil/badges) | 22 | Delta-N | Netherlands |
+|  | [Maik Müller](https://www.credly.com/users/aatmmr/badges) | 22 | Eficode | Germany |
 |  | [Peter Szekeli](https://www.credly.com/users/peter-szekeli/badges) | 22 | Xebia | Netherlands |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,540
+- **Total Certified Users**: 4,541
 - **Total Badges Earned**: 7,244
 - **Average Badges per User**: 1.60
 - **Highest Badge Count**: 26
