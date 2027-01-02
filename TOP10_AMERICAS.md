@@ -1,6 +1,6 @@
 # 🌎 TOP 10 GitHub Certifications - Americas
 
-> Last updated: January 01, 2027 at 05:22 UTC
+> Last updated: January 02, 2027 at 04:53 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
